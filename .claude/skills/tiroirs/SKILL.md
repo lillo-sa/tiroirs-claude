@@ -1,11 +1,12 @@
 ---
 name: tiroirs
-description: Donne une mémoire à un projet avec une fiche, des tiroirs et un relais. À utiliser quand la personne dit « range-moi ça », « retiens ça », « passe le relais » ou « on reprend ».
+description: Donne une mémoire à un projet avec une fiche, des tiroirs et un relais. Gives a project a memory with a sheet, drawers and a relay. À utiliser quand la personne dit « range-moi ça », « retiens ça », « passe le relais », « on reprend », or says "save this", "remember this", "pass the relay", "pick up where we left off".
 ---
 
 # Les tiroirs : une mémoire simple
 
 La personne n'est peut-être pas codeuse. Parle simplement, sans jargon.
+Réponds toujours dans la langue de la personne (français, anglais…), et écris les fichiers dans cette langue.
 
 ## Règles
 1. Montre ce que tu vas écrire et attends son « oui » avant de modifier un fichier.
